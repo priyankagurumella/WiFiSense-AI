@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wifisense-ai"
+version = "0.1.0"
+description = "Original Wi-Fi CSI sensing research platform"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy>=1.26,<3.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
